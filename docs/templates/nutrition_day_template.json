@@ -1,0 +1,31 @@
+{
+  "date": "YYYY-MM-DD",
+  "day": "Monday",
+  "plan_type": "High",
+  "energy_target_kcal": 2840,
+  "macronutrient_targets_g": {
+    "protein": 200,
+    "fat": 92,
+    "carbs": 340
+  },
+  "meals": [
+    {
+      "label": "pre_workout",
+      "items": [
+        {"food": "Food name", "amount": "100 g", "protein": 0, "fat": 0, "carbs": 0}
+      ]
+    }
+  ],
+  "totals_g": {
+    "protein": 0,
+    "fat": 0,
+    "carbs": 0
+  },
+  "totals_kcal": 0,
+  "delta_vs_target_g": {
+    "protein": 0,
+    "fat": 0,
+    "carbs": 0
+  },
+  "notes": ""
+}

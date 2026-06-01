@@ -1,0 +1,40 @@
+# Copy into data/training/YYYY/ and update the fields below.
+date: YYYY-MM-DD
+day: Monday
+type_label: Lower Body
+type: lower-body
+plan_label: Current Training Plan
+plan: current-training-plan
+duration_target_min: 70
+duration_target_label: 70 min
+status: logged
+source_file: ''  # optional backlink when imported from legacy data
+tags:
+  - current-plan
+  - lower-body
+exercises:
+  - name: Romanian Deadlift
+    focus: Maintain neutral spine, 2s eccentric
+    sets:
+      - completed: false
+        reps: 8
+        weight_raw: 70
+        unit: kg
+        variant: T  # Top/Backoff/Drop etc.
+        raw: ''
+    notes:
+      - Cue: bar close to shins
+  - name: Leg Press (high & wide)
+    focus: Glute bias, tempo 3-1-1
+    sets: []
+cardio:
+  - modality: Zone 2 treadmill
+    duration_min: 20
+    intensity: 130 bpm target
+    notes: []
+recovery:
+  sleep_quality: null
+  soreness_notes: ''
+general_notes:
+  - Any observations that do not belong to a single exercise
+raw_log: ''  # optional free-form notes or copy of original text
